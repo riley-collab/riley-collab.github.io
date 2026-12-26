@@ -58,6 +58,7 @@ Stack: TypeScript, Next.js, Claude API, Resend, GitHub Actions, Vercel
 Always use this generic name. Riley has not approved using the product's real name.
 Stack: TypeScript, NestJS, React Router, Supabase, Stripe, Nx, Claude & Gemini
 - AI-assisted platform taking Canadian and US food & beverage brands from recipe to a compliant, print-ready label (nutrition facts, label design, automated regulatory findings reviewed by a human)
+- Evaluated and reworked the LLM prompts behind the AI label-compliance checks, measuring accuracy, speed and cost: halved check time and cost with accuracy unchanged (verified by running labels repeatedly on different examples with the old vs new prompts)
 - Built pay-as-you-go billing: Stripe Checkout credit packs priced in CAD, signed webhooks proxied to a private API, checks that refuse to sell or credit a purchase in the wrong currency
 - Built the team compliance review workflow: comments on findings, a "pass as is" decision, and label sign-off that automatically clears whenever the label changes
 
